@@ -16,7 +16,7 @@ jobs:
     with:
       module-name: machineshop
       environment-name: k8s
-      runs-on: ghr-machineshop-skyami-cicd
+      runs-on: dagger-labul
       golint-version: v1.64.5-alpine
       golang-version: "1.24.0"
       accept-linterrors: true

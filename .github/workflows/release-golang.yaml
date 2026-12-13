@@ -18,7 +18,7 @@ jobs:
     with:
       tag-name: ${{ github.event.inputs.release-tag }}
       environment-name: k8s
-      runs-on: ghr-machineshop-labda-test
+      runs-on: ubuntu-latest
       alpine-version: 3.19.0
       continue-error: false
     secrets: inherit # pragma: allowlist secret
@@ -31,7 +31,7 @@ jobs:
     with:
       module-name: machineshop
       environment-name: k8s
-      runs-on: ghr-machineshop-labda-test
+      runs-on: ubuntu-latest
       goreleaser-version: v1.26.2
       golang-version: 1.23.4
     secrets: inherit # pragma: allowlist secret
